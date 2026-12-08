@@ -2,8 +2,8 @@
   AYUSH RAYAL — GitHub profile
   Dark stone × minimal monochrome × editorial.
   Palette  #080808 · #101010 · #151515 · #1C1C1C · #303030 · #F5F5F5 · #A3A3A3 · #737373 · accent #FFFFFF (one red dot = unavailable)
-  Every visual in /assets is committed to this repository. Upload the whole assets/ folder together with this file,
-  otherwise the banner, headings and project cards will show as broken images.
+  Every visual in /assets is committed to this repository. Upload assets/, scripts/ and .github/ together with this file,
+  otherwise the banner, headings, project cards and stats will show as broken images.
 -->
 
 <p align="center">
@@ -34,7 +34,7 @@
 
 I'm a software developer from Dehradun with a BCA from Uttaranchal University. I like problems that live somewhere between code and business: a store that isn't converting, a team running its operations out of spreadsheets, marketing data that nobody can read at a glance.
 
-Today I work at **VITALIS MEDIA** as a CRO Specialist and Software Developer. My days move between full-stack builds, CRMs and business applications, Shopify themes and Liquid sections, analytics dashboards, and the small interface changes that help a product page convert. Building on both sides of that line has taught me to judge software by whether it gets used and whether it helps, not only by how clean the code is.
+Today I work at **Vytalis Media** as a CRO Specialist and Software Developer. My days move between full-stack builds, CRMs and business applications, Shopify themes and Liquid sections, analytics dashboards, and the small interface changes that help a product page convert. Building on both sides of that line has taught me to judge software by whether it gets used and whether it helps, not only by how clean the code is.
 
 I'm currently learning **Meta Ads and performance marketing**, so the dashboards and stores I build are shaped by how campaigns actually run.
 
@@ -58,7 +58,7 @@ I'm currently learning **Meta Ads and performance marketing**, so the dashboards
   <tr>
     <td width="32%" valign="top">
       <sub>NOW</sub><br/>
-      <b>VITALIS MEDIA</b><br/>
+      <b>Vytalis Media</b><br/>
       <sub>CRO Specialist &amp; Software Developer</sub>
     </td>
     <td width="68%" valign="top">
@@ -101,9 +101,9 @@ I'm currently learning **Meta Ads and performance marketing**, so the dashboards
 <table>
   <tr>
     <td width="50%" valign="top">
-      <img src="./assets/cards/p02-vitalis-media.jpg" width="100%" alt="Project 02, Vitalis Media company website. Status: in development." />
-      <br/><b>Vitalis Media — Company Website</b><br/>
-      <sub>Single-page homepage for VITALIS MEDIA: hero, funnel and service sections, process, ROI, FAQ and a booking call-to-action. Hand-built in HTML, CSS and JavaScript. The domain is reserved and the site isn't deployed yet.</sub><br/><br/>
+      <img src="./assets/cards/p02-vytalis-media.jpg" width="100%" alt="Project 02, Vytalis Media company website. Status: in development." />
+      <br/><b>Vytalis Media — Company Website</b><br/>
+      <sub>Single-page homepage for Vytalis Media: hero, funnel and service sections, process, ROI, FAQ and a booking call-to-action. Hand-built in HTML, CSS and JavaScript. The domain is reserved and the site isn't deployed yet.</sub><br/><br/>
       <a href="https://vytalismedia.com/"><img src="https://img.shields.io/badge/vytalismedia.com%20%C2%B7%20NOT%20YET%20LIVE-262626?style=flat-square" alt="vytalismedia.com, not yet live" /></a>
     </td>
     <td width="50%" valign="top">
@@ -117,13 +117,13 @@ I'm currently learning **Meta Ads and performance marketing**, so the dashboards
     <td width="50%" valign="top">
       <img src="./assets/cards/p04-vm-crm.jpg" width="100%" alt="Project 04, VM CRM. Status: temporarily unavailable." />
       <br/><b>VM CRM</b><br/>
-      <sub>Internal CRM for VITALIS MEDIA, built around the team's business workflows and operational management. React and SCSS frontend; Node, Express, MongoDB and Redis backend. Currently offline due to a hosting suspension.</sub><br/><br/>
+      <sub>Internal CRM for Vytalis Media, built around the team's business workflows and operational management. React and SCSS frontend; Node, Express, MongoDB and Redis backend. Currently offline due to a hosting suspension.</sub><br/><br/>
       <a href="https://vm-crm.onrender.com/"><img src="https://img.shields.io/badge/vm--crm.onrender.com%20%C2%B7%20OFFLINE-262626?style=flat-square" alt="vm-crm.onrender.com, currently offline" /></a>
     </td>
     <td width="50%" valign="top">
       <img src="./assets/cards/p05-vytalis-intelligence.jpg" width="100%" alt="Project 05, Vytalis Intelligence. Status: temporarily unavailable due to a hosting issue." />
       <br/><b>Vytalis Intelligence</b><br/>
-      <sub>A SaaS analytics product for direct-to-consumer brands that brings advertising and e-commerce data into one view: Meta Ads analytics, a Shopify analytics architecture, KPI dashboards and data visualisation, backed by API integrations. A separate product from the VITALIS MEDIA company. Temporarily unavailable due to a hosting issue.</sub><br/><br/>
+      <sub>A SaaS analytics product for direct-to-consumer brands that brings advertising and e-commerce data into one view: Meta Ads analytics, a Shopify analytics architecture, KPI dashboards and data visualisation, backed by API integrations. A separate product from the Vytalis Media company. Temporarily unavailable due to a hosting issue.</sub><br/><br/>
       <code>React</code> <code>Vite</code> <code>TypeScript</code> <code>Tailwind</code> <code>Recharts</code> <code>Axios</code> <code>Node.js</code> <code>Express</code> <code>MongoDB</code> <code>Mongoose</code> <code>JWT</code><br/><br/>
       <a href="https://vytalisintelligence.com/"><img src="https://img.shields.io/badge/vytalisintelligence.com%20%C2%B7%20OFFLINE-262626?style=flat-square" alt="vytalisintelligence.com, currently offline" /></a>
     </td>
@@ -285,23 +285,25 @@ I'm currently learning **Meta Ads and performance marketing**, so the dashboards
 <h2><img src="./assets/h-activity.svg" width="100%" alt="06 — Activity" /></h2>
 
 <!--
-  Live cards; nothing here is hard-coded. Every card links to the GitHub profile, so the data is one click away even if a service is down.
-  Checked Dec 2026: github-readme-stats.vercel.app (503) and github-readme-activity-graph.vercel.app (402, paused) were unavailable,
-  so these use streak-stats.demolab.com and github-profile-summary-cards.vercel.app, which both responded.
+  These four cards are generated from live GitHub data by scripts/stats/profile-stats.mjs
+  and refreshed daily by .github/workflows/profile-stats.yml. No numbers are hard-coded,
+  and because the SVGs live in this repository they never depend on a third-party stats service.
 -->
 
 <p align="center">
-  <a href="https://github.com/ayushrayal?tab=repositories"><img src="https://github-profile-summary-cards.vercel.app/api/cards/stats?username=ayushrayal&theme=dark" width="49%" alt="GitHub statistics for ayushrayal" /></a>
-  <a href="https://github.com/ayushrayal?tab=repositories"><img src="https://github-profile-summary-cards.vercel.app/api/cards/most-commit-language?username=ayushrayal&theme=dark" width="49%" alt="Top languages by commit for ayushrayal" /></a>
+  <a href="https://github.com/ayushrayal?tab=repositories"><img src="./assets/stats/stats.svg" width="49%" alt="GitHub statistics for ayushrayal: commits, pull requests, issues, public repositories, stars, followers and active days" /></a>
+  <a href="https://github.com/ayushrayal?tab=repositories"><img src="./assets/stats/languages.svg" width="49%" alt="Top languages across ayushrayal's repositories, by primary language" /></a>
 </p>
 
 <p align="center">
-  <a href="https://github.com/ayushrayal"><img src="https://streak-stats.demolab.com/?user=ayushrayal&theme=dark&background=0A0A0A&border=303030&stroke=303030&ring=F5F5F5&fire=F5F5F5&currStreakNum=F5F5F5&currStreakLabel=F5F5F5&sideNums=F5F5F5&sideLabels=A3A3A3&dates=737373" width="98.6%" alt="Contribution streak for ayushrayal" /></a>
+  <a href="https://github.com/ayushrayal"><img src="./assets/stats/streak.svg" width="98.6%" alt="Contribution streak for ayushrayal: total contributions, current streak and longest streak" /></a>
 </p>
 
 <p align="center">
-  <a href="https://github.com/ayushrayal"><img src="https://github-profile-summary-cards.vercel.app/api/cards/profile-details?username=ayushrayal&theme=dark" width="98.6%" alt="Contribution activity graph for ayushrayal over the last year" /></a>
+  <a href="https://github.com/ayushrayal"><img src="./assets/stats/activity.svg" width="98.6%" alt="Weekly contribution activity for ayushrayal over the last 52 weeks" /></a>
 </p>
+
+<p align="center"><sub>REFRESHED DAILY FROM GITHUB</sub></p>
 
 <br/>
 
